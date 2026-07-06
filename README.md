@@ -88,21 +88,6 @@ These features are converted into numerical vectors using the **Bag of Words (Bo
 
 ![All Movies](screenshots/all_movies.png)
 
----
-
-## 🎥 Demo
-
-Watch the demo video here:
-
-https://youtu.be/0BJgu4qZqOM
-
----
-
-## 🚀 Live Demo
-
-https://movie-recommender-syst.streamlit.app/
-
----
 
 ## 📂 Project Structure
 
